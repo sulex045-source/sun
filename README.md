@@ -4,9 +4,7 @@
 
 ## Try it
 
-Open [`index.html`](./index.html) in any modern browser. No build step, account, API key, install, or internet connection is needed after the file is downloaded.
-
-To put it online for everyone, enable **GitHub Pages** in the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. GitHub will show the live site URL there once it finishes publishing.
+[Open the live daylight planner](https://sulex045-source.github.io/sun/), or open [`index.html`](./index.html) directly in any modern browser. No build step, account, API key, install, or internet connection is needed after the file is downloaded.
 
 ## Use the planner
 
